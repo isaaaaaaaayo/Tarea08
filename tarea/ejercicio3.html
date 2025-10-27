@@ -1,0 +1,63 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ejercicio 3 </title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <script>
+    function mostrarOcultar() {
+      let imagen = document.querySelector("#miImagen"); 
+      if (imagen.style.display === "none") {
+        imagen.style.display = "block"; 
+      } else {
+        imagen.style.display = "none"; 
+      }
+    }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="logo-container">
+      <img src="images/pochaco.jpg" alt="isa" class="logo">
+      <h1>Isa's Homework</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Hola</a></li>
+        <li><a href="ejercicio1.html">Texto</a></li>
+        <li><a href="ejercicio2.html">Color</a></li>
+        <li><a href="ejercicio3.html">Imagen</a></li>
+        <li><a href="ejercicio4.html">Fondo</a></li>
+        <li><a href="ejercicio5.html">Clics</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="inicio">
+    <div class="inicio-text">
+      <h1>Ejercicio 3</h1>
+      <p>🎯 Objetivo: Usar document.querySelector() para mostrar u ocultar una imagen.</p>
+      <p>💡 Enunciado: Crea una imagen y un botón. Al hacer clic, si la imagen está visible, debe ocultarse; si está oculta, debe mostrarse.</p>
+      <br>
+    </div>
+
+    <div class="eje3">
+
+     <h2>Mostrar y ocultar una imagen</h2>
+      <div class="inicio-img">
+       <img src="images/pochaco4.jpg" alt="kill" id="miImagen">
+      </div>
+       <br>
+       <button onclick="mostrarOcultar()">Mostrar / Ocultar</button>
+
+    </div>
+  </section>
+  
+  <footer>
+    <p>© 2025 Isa's Homework. Todos los derechos reservados.</p>
+  </footer>
+</body>
+</html>
